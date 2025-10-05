@@ -1,0 +1,26 @@
+img {
+margin: 0 40px 20px 30px;
+background-color: #red;
+box-shadow: 10px 10px 15px 0px #780778;
+border-radius: 50px 5px 50px 5px;
+border: 2px solid #fcb8fc;}
+
+body {
+  background-color: purple;
+}
+
+
+
+h1 {
+  font-family: 'Rubik Bubbles', sans-serif;
+  font-weight: 600;
+}
+p {
+  font-family: 'Rubik Bubbles', sans-serif;
+  font-weight: 300;
+}
+a {
+  font-family: 'Rubik Bubbles', sans-serif;
+  font-weight: 600;
+  letter-soacine: 2px;
+}
